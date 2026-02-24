@@ -1,0 +1,51 @@
+export const latestWorks = [
+  {
+    id: "resume-analyzer",
+    title: "AI Resume Analyzer",
+    subtitle: "AI Hiring Tool",
+    image: "/projects/resume-analyzer.png",
+    tech: ["Java", "Spring Boot", "React", "OpenAI", "MySQL"],
+  },
+  {
+    id: "freelanceconnect",
+    title: "FreelanceConnect",
+    subtitle: "Marketplace Platform",
+    image: "/projects/freelanceconnect.png",
+    tech: ["Java", "Spring Boot", "React", "REST API"],
+  },
+  {
+    id: "primecontent",
+    title: "PRIMECONTENT",
+    subtitle: "Subscription Platform",
+    image: "/projects/primecontent.png",
+    tech: ["Spring Boot", "JWT", "Stripe", "MySQL"],
+  },
+  {
+    id: "saksham",
+    title: "Saksham Platform",
+    subtitle: "Role-based System",
+    image: "/projects/saksham.png",
+    tech: ["Java", "RBAC", "SQL"],
+  },
+  {
+    id: "content-ai",
+    title: "AI Content Engine",
+    subtitle: "Automation Tool",
+    image: "/projects/content-ai.png",
+    tech: ["AI", "Node.js", "React"],
+  },
+  {
+    id: "analytics",
+    title: "Analytics Dashboard",
+    subtitle: "Insights System",
+    image: "/projects/analytics.png",
+    tech: ["Charts", "APIs", "SQL"],
+  },
+  {
+    id: "portfolio",
+    title: "Developer Portfolio",
+    subtitle: "Personal Brand",
+    image: "/projects/portfolio.png",
+    tech: ["React", "Tailwind", "Framer Motion"],
+  },
+];
